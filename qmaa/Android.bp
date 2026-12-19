@@ -1,4 +1,7 @@
 soong_namespace {
+    imports: [
+        "kernel/oneplus/sm8650-modules",
+    ],
 }
 composer_srcs = ["*.cpp"]
 
